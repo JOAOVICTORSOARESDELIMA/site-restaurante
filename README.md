@@ -111,3 +111,9 @@ Para testar no computador, abra a pasta com qualquer servidor local (por exemplo
 - HTML, CSS e JavaScript puro, sem frameworks e sem etapa de build
 - Firebase Realtime Database (API REST) e Firebase Authentication
 - Fontes Pacifico e Poppins (Google Fonts)
+
+## Licença
+
+© 2026 João Victor Soares de Lima. **Todos os direitos reservados.**
+
+O código está público apenas como portfólio. Não é permitido copiar, modificar, hospedar ou usar este projeto, no todo ou em parte, sem autorização por escrito do autor. Veja o arquivo [LICENSE](LICENSE). Para pedir autorização: devjoaovictorsoares@gmail.com
